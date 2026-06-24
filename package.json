@@ -1,0 +1,14 @@
+{
+  "name": "playwright-e2e-test",
+  "version": "1.0.0",
+  "description": "coding the e2e testing project using typescript",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "lnnitheesha-commits",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.0"
+  }
+}
